@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+*.pyc
+*.ini
+*.conf
+.env
+*.flac
+*.wav
+*.mp3
+*.oxt
+*.zip
